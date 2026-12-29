@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,44026,a=>{"use strict";var b=a.i(43476),c=a.i(8164);a.s(["PrintButton",0,({label:a})=>(0,b.jsxs)("button",{type:"button",className:"btn-outline",onClick:()=>window.print(),children:[(0,b.jsx)(c.f,{name:"print"}),a]})])}]);
